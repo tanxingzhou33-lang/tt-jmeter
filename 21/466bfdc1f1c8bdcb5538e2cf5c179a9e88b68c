@@ -1,0 +1,23 @@
+sync.sh
+  509d687f05593206 1-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "21466bfdc1f1c8bdcb5538e2cf5c179a9e88b68c",
+  "prompts": {
+    "509d687f05593206": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd774730-e139-4e8d-9f30-5778cc0e5979",
+        "model": "glm-5.1"
+      },
+      "human_author": "tanxingzhou",
+      "messages": [],
+      "total_additions": 62,
+      "total_deletions": 0,
+      "accepted_lines": 62,
+      "overriden_lines": 0
+    }
+  }
+}
